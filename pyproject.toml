@@ -45,7 +45,7 @@ pymiesimx = "PyMieSimX.__main__:main"
 release = ["martinpdes-maintenance"]
 testing = ["martinpdes-maintenance[testing]"]
 browser = [
-    "playwright>=1.45,<2",
+    "playwright>=1.66.1,<2",
 ]
 dev = ["martinpdes-maintenance[dev]"]
 docs = [
